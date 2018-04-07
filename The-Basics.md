@@ -1,4 +1,4 @@
-#The basics
+# The basics
 
 Like in Charcoal, every ASCII character (plus `¶` and `ŗ`) in Canvas is a part of strings. `¶` are newlines and each `ŗ` gets replaced by an item from the stack. So `Hello, ¶ŗ!` would output `Hello, \n`, followed by the input and then `!`. In case you need to push 2 strings one after the other, you can separate them with `∙`.
 
