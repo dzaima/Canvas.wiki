@@ -1,14 +1,12 @@
-# The basics
-
-Like in Charcoal, every ASCII character (plus `¶` and `ŗ`) in Canvas is a part of strings. `¶` are newlines and each `ŗ` gets replaced by an item from the stack. So `Hello, ¶ŗ!` would output `Hello, \n`, followed by the input and then `!`. In case you need to push 2 strings one after the other, you can separate them with `∙`.
+Like in [Charcoal](https://github.com/somebody1234/Charcoal), every ASCII character (plus `¶` and `ŗ`) in Canvas are a part of strings. `¶` are newlines and each `ŗ` gets replaced by an item from the stack. So `Hello, ¶ŗ!` would output `Hello, \n`, followed by the first input and then `!`. In case you need to push two strings one after the other, you can separate them with `∙`.
 
 Otherwise, everything is a function. Mostly everything is a single character, but there are some multibyte commands (most notably the [palindromization stuff](https://github.com/dzaima/Canvas/blob/master/files/implemented.md#palindromizator-defs)).
 
 Execution is left-to-right, except when the code is in a loop or similar structure.  
-If there isn't an item on the stack to pop for a function, it'll take the next input (the inputs are cyclic).  
+If there isn't an item on the stack to pop for a function, it'll take the next input. The inputs are cyclic, so `ＰＰＰ` with two given inputs will output the 1st, then the 2nd and then the 1st again.  
 A simple program to add 5 to the input is [`５＋`](https://dzaima.github.io/Canvas/?u=JXVGRjE1JXVGRjBC,i=Mzc_,run,dev) - `５` pushes 5, and then `＋` adds that and the 1st input.
 
-The console contains the stack after each executed character, if `debug>0`.
+The console, while in dev mode, contains the stack history. 
 
 ## Loop Structures
 
